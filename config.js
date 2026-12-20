@@ -115,7 +115,7 @@ window.BUILDATHON = {
     leaders: ["927eb581f546a50d", "c025bc9316892c33"],
     /* Teams that get certificates though their submission is not on record (Jeevan Raksha's was deleted by mistake
        after submissions closed). Team name: their project link for the QR code, or "" (the QR then opens tutedude.com). */
-    extraTeams: { "Jeevan Raksha": "", "Python Hub": "" },
+    extraTeams: { "Jeevan Raksha": "https://github.com/Krishna1233/JEEVAN_RAKSHA", "Python Hub": "", "Phoenix": "https://github.com/AbhimanyuKaushik/HillWays" },
     /* The name to print for a person, in place of the one they registered with. By their email's key, like leaders. */
     names: { "9feb94abb195d707": "Anuja Dugad (Jain)" }
   }
